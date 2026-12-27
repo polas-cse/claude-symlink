@@ -4,5 +4,6 @@
     "allow": [],
     "deny": []
   },
-  "switchModelsOnFlag": true
+  "switchModelsOnFlag": true,
+  "agentPushNotifEnabled": true
 }
